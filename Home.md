@@ -11,5 +11,4 @@ The other groups code didn't build on my system due to character encoding, so i 
 ### 4
 Setting up Travis was new to me, but worked out fine.
 
-###
-Consider the task done.
+_Consider the task done._
