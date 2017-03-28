@@ -1,4 +1,4 @@
-# WASP SW Course
+# WASP SW Course Assignment: Software Tool Chain
 ## Iteration 1
 I have previous experience on using GIT both privately and professionally. The task wasn't too challenging.
 ## Iteration 2
